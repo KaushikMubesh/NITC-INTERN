@@ -1,0 +1,17 @@
+As part of the initial computer vision preprocessing tasks, you are required to select a fruit image dataset (mango, orange, apple, guava, papaya, etc.) and perform basic image preprocessing operations on the collected images. You may use publicly available datasets or create a small custom dataset.
+
+The following preprocessing tasks are to be completed:
+
+1.⁠ ⁠Perform background removal on fruit images using traditional image processing techniques and generate clean foreground outputs.
+
+2.⁠ ⁠Resize and standardize all images to a fixed resolution (e.g., 640×640) while maintaining aspect ratio and minimizing distortion.
+
+3.⁠ ⁠Apply image augmentation techniques such as rotation, flipping, brightness adjustment, contrast enhancement, blur, and noise addition to increase dataset diversity.
+
+4.⁠ ⁠Extract the Region of Interest (ROI) from fruit images and save cropped fruit regions separately for further analysis.
+
+5.⁠ ⁠Implement noise removal and filtering techniques such as Gaussian filtering, median filtering, and bilateral filtering to improve image quality.
+
+6.⁠ ⁠Create a preprocessing pipeline that integrates resizing, augmentation, filtering, and ROI extraction into a single automated workflow.
+
+7.⁠ ⁠Document the preprocessing workflow, including methodology, tools and used, observations, and challenges encountered during implementation.
